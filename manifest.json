@@ -1,0 +1,21 @@
+{
+  "name": "RutaLog - Nacional de Chocolates",
+  "short_name": "RutaLog",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://chocolates.com.co/wp-content/themes/nacional-de-chocolates/assets/images/Logo_CNCH.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://chocolates.com.co/wp-content/themes/nacional-de-chocolates/assets/images/Logo_CNCH.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

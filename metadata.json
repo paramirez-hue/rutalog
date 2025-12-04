@@ -1,0 +1,7 @@
+{
+  "name": "Copy of RutaLog - Registro de Conductores",
+  "description": "Aplicación móvil para el registro de salidas y llegadas de conductores mediante escaneo QR en puntos de control (CEDI).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
